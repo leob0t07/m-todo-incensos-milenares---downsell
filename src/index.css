@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+    --color-cream: #FBF9F5;
+    --color-graphite: #2C302E;
+    --color-terracotta: #C85A32;
+    --color-moss: #1C2826;
+  }
+
+  body {
+    background-color: #FBF9F5;
+    color: #2C302E;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6, .font-heading {
+    font-family: 'Montserrat', sans-serif;
+  }
+}
+
